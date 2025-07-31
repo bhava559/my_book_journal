@@ -1,0 +1,346 @@
+[
+  {
+    "bookName": "The Adventures of Tom Sawyer",
+    "authorName": ["Mark Twain"],
+    "description": "Includes bibliographical references (p. 213-216).",
+    "thumbnail": "https://covers.openlibrary.org/b/id/11403183-M.jpg",
+    "totalPages": 216,
+    "bookTag": "Classic"
+  },
+  {
+    "bookName": "The Count of Monte Cristo",
+    "authorName": ["Alexandre Dumas"],
+    "description": "A tale of revenge and redemption following Edmond Dantès, a sailor unjustly imprisoned, who escapes and seeks justice against those who betrayed him.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14564134-M.jpg",
+    "totalPages": 1276,
+    "bookTag": "Historical Fiction"
+  },
+  {
+    "bookName": "A Tale of Two Cities",
+    "authorName": ["Charles Dickens"],
+    "description": "Includes bibliographical references (p. xli-xlvii).\r\nIncludes updated editorial material, revised Dickens Chronology and new appendix.\r\nReprint\r\nUK/CAN/US",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8493695-M.jpg",
+    "totalPages": 400,
+    "bookTag": "Historical Fiction"
+  },
+  {
+    "bookName": "Hamlet",
+    "authorName": ["William Shakespeare"],
+    "description": "A tragedy about Prince Hamlet of Denmark, who seeks revenge against his uncle for murdering his father, exploring themes of madness, betrayal, and mortality.",
+    "thumbnail": "https://www.bing.com/images/search?view=detailV2&ccid=3uBJZ7dQ&id=8BFABAC2F3B347402FA0DFA3A7CA001BFF7D7F5E&thid=OIP.3uBJZ7dQbxlCsduiiI6c9wHaL0&mediaurl=https%3a%2f%2fcosmotheistchurch.org%2fwp-content%2fuploads%2f2020%2f04%2fHamlet-963x1536.jpeg&exph=1536&expw=963&q=hamlet+william+shakespeare+book+thumbnail&simid=608013387113976529&FORM=IRPRST&ck=418FCDB98E7C65DDE564D2A05023FC67&selectedIndex=1&itb=0",
+    "totalPages": 150,
+    "bookTag": "Classic"
+  },
+  {
+    "bookName": "To Kill a Mockingbird",
+    "authorName": ["Harper Lee"],
+    "description": "USA/CAN",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14351032-M.jpg",
+    "totalPages": 323,
+    "bookTag": "Fiction"
+  },
+  {
+    "bookName": "The Hunger Games",
+    "authorName": ["Suzanne Collins"],
+    "description": "In a dystopian future, Katniss Everdeen volunteers for a brutal competition where teens fight to the death, challenging the oppressive Capitol.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14618966-M.jpg",
+    "totalPages": 374,
+    "bookTag": "Young Adult"
+  },
+  {
+    "bookName": "The Catcher in the Rye",
+    "authorName": ["J. D. Salinger"],
+    "description": "US/CAN",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8427258-M.jpg",
+    "totalPages": 214,
+    "bookTag": "Fiction"
+  },
+  {
+    "bookName": "The Giving Tree",
+    "authorName": ["Shel Silverstein"],
+    "description": "A poignant children’s story about the selfless love of a tree for a boy, exploring themes of giving and gratitude.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/11769478-M.jpg",
+    "totalPages": 57,
+    "bookTag": "Children’s"
+  },
+  {
+    "bookName": "The Great Gatsby",
+    "authorName": ["F. Scott Fitzgerald"],
+    "description": "A classic novel set in the Jazz Age, following Jay Gatsby’s obsessive love for Daisy Buchanan and his pursuit of the American Dream.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14314120-M.jpg",
+    "totalPages": 208,
+    "bookTag": "Classic"
+  },
+  {
+    "bookName": "7 Habits of Highly Effective People : Revised and Updated",
+    "authorName": ["Stephen R. Covey", "Sean Covey"],
+    "description": "A self-help guide offering seven habits to achieve personal and professional effectiveness, emphasizing principles like proactivity and synergy.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14633458-M.jpg",
+    "totalPages": 432,
+    "bookTag": "Self-Help"
+  },
+  {
+    "bookName": "Zen Speaks",
+    "authorName": ["Zhizhong Cai"],
+    "description": "A graphic novel adaptation of Zen teachings, using comics to convey philosophical insights and wisdom.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/240726-M.jpg",
+    "totalPages": 159,
+    "bookTag": "Non-Fiction"
+  },
+  {
+    "bookName": "The Kite Runner",
+    "authorName": ["Khaled Hosseini"],
+    "description": "A story of friendship and redemption set in Afghanistan, following Amir’s journey to atone for betraying his childhood friend Hassan.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14846878-M.jpg",
+    "totalPages": 400,
+    "bookTag": "Fiction"
+  },
+  {
+    "bookName": "I, Robot",
+    "authorName": ["Isaac Asimov"],
+    "description": "A collection of science fiction short stories exploring the interactions between humans and robots, introducing Asimov’s Three Laws of Robotics.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/11395675-M.jpg",
+    "totalPages": 224,
+    "bookTag": "Science Fiction"
+  },
+  {
+    "bookName": "The Unhoneymooners",
+    "authorName": ["Christina Lauren"],
+    "description": "A romantic comedy about Olive and Ethan, forced to share a vacation pretending to be newlyweds, leading to unexpected sparks.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8798616-M.jpg",
+    "totalPages": 416,
+    "bookTag": "Romance"
+  },
+  {
+    "bookName": "The Bluest Eye",
+    "authorName": ["Toni Morrison"],
+    "description": "A novel exploring race, beauty, and identity through the story of Pecola Breedlove, a young Black girl yearning for acceptance.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14599769-M.jpg",
+    "totalPages": 205,
+    "bookTag": "Fiction"
+  },
+  {
+    "bookName": "Sapiens A Brief Story of Humankind",
+    "authorName": ["Yuval Noah Harari", "Daniel Casanave", "David Vandermeulen", "Pierre-Emmanuel Dauzat", "Joandomènec Ros i Aragonès", "Andoni Sagarna", "Xabier Kintana", "David Casanave"],
+    "description": "A narrative history of humanity, examining how biology, culture, and technology shaped Homo sapiens’ development.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14369194-M.jpg",
+    "totalPages": 464,
+    "bookTag": "Non-Fiction"
+  },
+  {
+    "bookName": "The Power of Habit",
+    "authorName": ["Charles Duhigg"],
+    "description": "Includes bibliographical references and index.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14842390-M.jpg",
+    "totalPages": 371,
+    "bookTag": "Self-Help"
+  },
+  {
+    "bookName": "Twilight",
+    "authorName": ["Stephenie Meyer"],
+    "description": "A young adult romance about Bella Swan, who falls in love with vampire Edward Cullen, navigating love and danger.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12642040-M.jpg",
+    "totalPages": 544,
+    "bookTag": "Young Adult"
+  },
+  {
+    "bookName": "The Midnight Library",
+    "authorName": ["Matt Haig"],
+    "description": "Source title: The Midnight Library: A Novel",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10313767-M.jpg",
+    "totalPages": 304,
+    "bookTag": "Fiction"
+  },
+  {
+    "bookName": "Harry Potter and the Philosopher's Stone",
+    "authorName": ["J. K. Rowling"],
+    "description": "First published in Great Britain in 1997\r\n\r\nWinner of the 1997 Smarties Gold Award.\r\nUK edition",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10580372-M.jpg",
+    "totalPages": 224,
+    "bookTag": "Fantasy"
+  },
+  {
+    "bookName": "Concise Guide to Writing 4e & Pocket Style Manual 4e & Portfolio Keeping",
+    "authorName": ["Rise B. Axelrod"],
+    "description": "A comprehensive guide for students on effective writing, style, and portfolio management for academic and professional success.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14633459-M.jpg",
+    "totalPages": 300,
+    "bookTag": "Non-Fiction"
+  },
+  {
+    "bookName": "Brave New World",
+    "authorName": ["Aldous Huxley"],
+    "description": "A dystopian novel depicting a futuristic society where citizens are genetically engineered and pacified by a drug called Soma.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12992919-M.jpg",
+    "totalPages": 281,
+    "bookTag": "Science Fiction"
+  },
+  {
+    "bookName": "Thinking, Fast and Slow",
+    "authorName": ["Daniel Kahneman"],
+    "description": "A groundbreaking exploration of human decision-making, contrasting fast, intuitive thinking with slow, deliberate reasoning.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/7889800-M.jpg",
+    "totalPages": 499,
+    "bookTag": "Non-Fiction"
+  },
+  {
+    "bookName": "Alexander Hamilton",
+    "authorName": ["Ron Chernow"],
+    "description": "Includes bibliographical references (p. [780]-788) and index.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8261375-M.jpg",
+    "totalPages": 818,
+    "bookTag": "Biography"
+  },
+  {
+    "bookName": "Fifty Shades of Grey",
+    "authorName": ["E. L. James"],
+    "description": "An erotic romance novel following the intense relationship between Anastasia Steele and billionaire Christian Grey.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14566895-M.jpg",
+    "totalPages": 514,
+    "bookTag": "Romance"
+  },
+  {
+    "bookName": "The Ingenious Hidalgo Don Quixote de la Mancha",
+    "authorName": ["Miguel de Cervantes Saavedra"],
+    "description": "A classic novel about Don Quixote, a delusional knight, and his squire Sancho Panza, exploring idealism and reality.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12137158-M.jpg",
+    "totalPages": 1023,
+    "bookTag": "Classic"
+  },
+  {
+    "bookName": "Fahrenheit 451",
+    "authorName": ["Ray Bradbury"],
+    "description": "US / CAN edition",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12460599-M.jpg",
+    "totalPages": 256,
+    "bookTag": "Science Fiction"
+  },
+  {
+    "bookName": "Invisible Man",
+    "authorName": ["Ralph Ellison"],
+    "description": "A novel about an unnamed Black protagonist navigating racial prejudice and identity in mid-20th-century America.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9367105-M.jpg",
+    "totalPages": 581,
+    "bookTag": "Fiction"
+  },
+  {
+    "bookName": "Rebecca",
+    "authorName": ["Daphne du Maurier"],
+    "description": "\"Including selections from The Rebecca notebook and Other memories\"--Cover.\n\n\"...new edition of the beloved classic...\"--P. [4] of cover.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8765889-M.jpg",
+    "totalPages": 410,
+    "bookTag": "Fiction"
+  },
+  {
+    "bookName": "Eat, Pray, Love",
+    "authorName": ["Elizabeth Gilbert"],
+    "description": "Previously published: New York : Viking Penguin, 2006.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6942045-M.jpg",
+    "totalPages": 334,
+    "bookTag": "Non-Fiction"
+  },
+  {
+    "bookName": "Station Eleven",
+    "authorName": ["Emily St. John Mandel"],
+    "description": "A post-apocalyptic novel following a troupe of actors in a world devastated by a pandemic, exploring art and survival.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/7369961-M.jpg",
+    "totalPages": 352,
+    "bookTag": "Fiction"
+  },
+  {
+    "bookName": "How to Win Friends and Influence People",
+    "authorName": ["Dale Carnegie"],
+    "description": "A self-help classic offering practical advice on building relationships, influencing others, and achieving personal success.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14633460-M.jpg",
+    "totalPages": 320,
+    "bookTag": "Self-Help"
+  },
+  {
+    "bookName": "Fifty Shades Darker",
+    "authorName": ["E. L. James"],
+    "description": "The second book in the Fifty Shades series, deepening the romantic and emotional journey of Anastasia and Christian.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14566885-M.jpg",
+    "totalPages": 544,
+    "bookTag": "Romance"
+  },
+  {
+    "bookName": "Julius Caesar",
+    "authorName": ["William Shakespeare"],
+    "description": "New Folger Library Shakespeare",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8995811-M.jpg",
+    "totalPages": 288,
+    "bookTag": "Classic"
+  },
+  {
+    "bookName": "Crime and Punishment",
+    "authorName": ["Fyodor Dostoevsky"],
+    "description": "Includes bibliographical references (p. [xxiii]-xxiv).",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14935910-M.jpg",
+    "totalPages": 671,
+    "bookTag": "Classic"
+  },
+  {
+    "bookName": "The Alchemist",
+    "authorName": ["Paulo Coelho"],
+    "description": "A philosophical novel about Santiago, a shepherd, pursuing his dreams and discovering his personal legend.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/15102369-M.jpg",
+    "totalPages": 208,
+    "bookTag": "Fiction"
+  },
+  {
+    "bookName": "The Adventures of Huckleberry Finn",
+    "authorName": ["Mark Twain"],
+    "description": "Includes bibliographical references (p. [xxxi]-xxxiii).",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13398433-M.jpg",
+    "totalPages": 327,
+    "bookTag": "Classic"
+  },
+  {
+    "bookName": "The Grapes of Wrath",
+    "authorName": ["John Steinbeck"],
+    "description": "A novel chronicling the Joad family’s struggles during the Great Depression, exploring themes of poverty and injustice.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/111512-M.jpg",
+    "totalPages": 464,
+    "bookTag": "Classic"
+  },
+  {
+    "bookName": "The Crucible",
+    "authorName": ["Arthur Miller"],
+    "description": "US/CAN",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10520140-M.jpg",
+    "totalPages": 143,
+    "bookTag": "Drama"
+  },
+  {
+    "bookName": "Moby-Dick, or, The Whale",
+    "authorName": ["Herman Melville"],
+    "description": "Includes bibliographical references (p. [xxix]-xxx).",
+    "thumbnail": "https://covers.openlibrary.org/b/id/110556-M.jpg",
+    "totalPages": 654,
+    "bookTag": "Classic"
+  },
+  {
+    "bookName": "Herzog",
+    "authorName": ["Saul Bellow"],
+    "description": "\"Introduction by Philip Roth\"--Cover.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6627490-M.jpg",
+    "totalPages": 371,
+    "bookTag": "Fiction"
+  },
+  {
+    "bookName": "Pride and Prejudice",
+    "authorName": ["Jane Austen"],
+    "description": "A classic romance novel following Elizabeth Bennet and Mr. Darcy as they navigate love, pride, and societal expectations.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12645114-M.jpg",
+    "totalPages": 435,
+    "bookTag": "Classic"
+  },
+  {
+    "bookName": "A Brief History of Time",
+    "authorName": ["Stephen Hawking"],
+    "description": "A popular science book explaining complex concepts like the Big Bang, black holes, and the nature of time.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14589690-M.jpg",
+    "totalPages": 256,
+    "bookTag": "Non-Fiction"
+  }
+]

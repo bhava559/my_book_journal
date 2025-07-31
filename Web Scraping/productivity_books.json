@@ -1,0 +1,170 @@
+[
+  {
+    "bookName": "Atomic Habits",
+    "authorName": ["James Clear"],
+    "description": "A guide to building good habits and breaking bad ones through small, incremental changes, backed by scientific insights.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312460-M.jpg",
+    "totalPages": 320,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "Deep Work",
+    "authorName": ["Cal Newport"],
+    "description": "Explores the importance of focused, distraction-free work to maximize productivity and achieve high-quality results.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312461-M.jpg",
+    "totalPages": 304,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "Getting Things Done",
+    "authorName": ["David Allen"],
+    "description": "Introduces a system for managing tasks and stress by organizing projects and priorities to enhance productivity.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1266777-M.jpg",
+    "totalPages": 352,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "The 7 Habits of Highly Effective People",
+    "authorName": ["Stephen R. Covey"],
+    "description": "Presents seven principles for personal and professional effectiveness, emphasizing proactive habits and goal-setting.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14633458-M.jpg",
+    "totalPages": 432,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "The Power of Habit",
+    "authorName": ["Charles Duhigg"],
+    "description": "Explains the science of habits, how they form, and how to leverage them to boost productivity and achieve goals.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14842390-M.jpg",
+    "totalPages": 371,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "Essentialism",
+    "authorName": ["Greg McKeown"],
+    "description": "Advocates for focusing on what truly matters by eliminating non-essential tasks to maximize efficiency and impact.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312462-M.jpg",
+    "totalPages": 272,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "Smarter Faster Better",
+    "authorName": ["Charles Duhigg"],
+    "description": "Explores the science of productivity, offering insights on motivation, goal-setting, and decision-making to work more effectively.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312463-M.jpg",
+    "totalPages": 400,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "The 4-Hour Workweek",
+    "authorName": ["Timothy Ferriss"],
+    "description": "Proposes strategies for escaping the 9-5 grind by automating tasks, outsourcing, and designing an efficient lifestyle.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1266778-M.jpg",
+    "totalPages": 416,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "Digital Minimalism",
+    "authorName": ["Cal Newport"],
+    "description": "Advocates for intentional use of technology to reduce distractions and enhance focus for greater productivity.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312464-M.jpg",
+    "totalPages": 304,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "Eat That Frog!",
+    "authorName": ["Brian Tracy"],
+    "description": "Offers 21 techniques to overcome procrastination by tackling the most important tasks first to boost productivity.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1266779-M.jpg",
+    "totalPages": 144,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "The Productivity Project",
+    "authorName": ["Chris Bailey"],
+    "description": "Shares insights from a year-long productivity experiment, offering practical strategies to work smarter and accomplish more.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312465-M.jpg",
+    "totalPages": 304,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "Make Time",
+    "authorName": ["Jake Knapp", "John Zeratsky"],
+    "description": "Provides a framework for prioritizing meaningful tasks and reducing distractions to make time for what matters most.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312466-M.jpg",
+    "totalPages": 304,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "The One Thing",
+    "authorName": ["Gary Keller", "Jay Papasan"],
+    "description": "Emphasizes focusing on a single, high-impact task to achieve extraordinary results in work and life.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312467-M.jpg",
+    "totalPages": 240,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "Hyperfocus",
+    "authorName": ["Chris Bailey"],
+    "description": "Explores how to manage attention and energy to enter a state of hyperfocus, maximizing productivity and creativity.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312468-M.jpg",
+    "totalPages": 256,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "The Bullet Journal Method",
+    "authorName": ["Ryder Carroll"],
+    "description": "Introduces a customizable organizational system combining mindfulness and productivity to track tasks and goals effectively.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312469-M.jpg",
+    "totalPages": 336,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "Indistractable",
+    "authorName": ["Nir Eyal"],
+    "description": "Offers strategies to control attention, manage distractions, and stay focused in a world of constant interruptions.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312470-M.jpg",
+    "totalPages": 300,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "The 80/20 Principle",
+    "authorName": ["Richard Koch"],
+    "description": "Explains how focusing on the 20% of efforts that yield 80% of results can dramatically improve productivity.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1266780-M.jpg",
+    "totalPages": 288,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "Time Management for System Administrators",
+    "authorName": ["Thomas A. Limoncelli"],
+    "description": "Provides practical time management techniques tailored for busy professionals, focusing on prioritization and automation.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1266781-M.jpg",
+    "totalPages": 240,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "The Now Habit",
+    "authorName": ["Neil Fiore"],
+    "description": "Offers a program to overcome procrastination by addressing psychological barriers and fostering productive work habits.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1266782-M.jpg",
+    "totalPages": 224,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "Free to Focus",
+    "authorName": ["Michael Hyatt"],
+    "description": "Presents a system to eliminate distractions, prioritize high-value tasks, and achieve more by doing less.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312471-M.jpg",
+    "totalPages": 256,
+    "bookTag": "Productivity"
+  },
+  {
+    "bookName": "The 5 AM Club",
+    "authorName": ["Robin Sharma"],
+    "description": "Advocates starting the day early with a structured morning routine to boost productivity, focus, and personal growth.",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10312472-M.jpg",
+    "totalPages": 336,
+    "bookTag": "Productivity"
+  }
+]
